@@ -1,0 +1,20 @@
+import java.util.Scanner;
+class fibonacci
+{
+    public static void main(String args[])
+    {
+        Scanner sc= new Scanner(System.in);
+        int a=0,b=1,n;
+        System.out.println("enter th number of terms");
+        n=sc.nextInt();
+        System.out.print(a+" "+b);
+        for(int i=2;i<n;i++)
+        {
+            int c=a+b;
+            System.out.print(" "+c);
+            a=b;
+            b=c;
+        }
+        sc.close();
+    }
+}
